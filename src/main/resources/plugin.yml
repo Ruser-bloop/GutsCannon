@@ -4,6 +4,6 @@ main: me.guts.cannon.GutsCannon
 api-version: '26.3'
 commands:
   gutscannon:
-    description: Выдать ручную пушку Гатса
-    usage: /gutscannon
-    permission: gutscannon.give
+    description: Выдать ручную пушку Гатса или перезагрузить конфиг
+    usage: /gutscannon [reload]
+    permission: gutscannon.admin
