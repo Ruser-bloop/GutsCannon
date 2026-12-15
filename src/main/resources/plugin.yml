@@ -1,0 +1,9 @@
+name: GutsCannon
+version: '1.0'
+main: me.guts.cannon.GutsCannon
+api-version: '26.3'
+commands:
+  gutscannon:
+    description: Выдать ручную пушку Гатса
+    usage: /gutscannon
+    permission: gutscannon.give
